@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Filmes</title>
+</head>
+<body>
+    <h1>Lista de Filmes</h1>
+    {% if filme %}
+        <ul>
+            {% for filme in filme %}
+                <li>{{ filme.titulo }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>sem filmes.</p>
+    {% endif %}
+</body>
+</html>
